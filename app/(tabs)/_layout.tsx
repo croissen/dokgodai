@@ -1,8 +1,8 @@
 // app/(tabs)/_layout.tsx
-import { Tabs } from 'expo-router';
-import React from 'react';
 import { HapticTab } from '@/components/haptic-tab';
 import { IconSymbol } from '@/components/ui/icon-symbol';
+import { Tabs } from 'expo-router';
+import React from 'react';
 // useColorScheme은 이제 사용하지 않고 useTheme 훅을 사용해
 import { useTheme } from '../../contexts/ThemeContext'; // 경로 수정
 
@@ -23,7 +23,10 @@ export default function TabLayout() {
         tabBarButton: HapticTab,
         tabBarStyle: {
           backgroundColor: tabBarBgColor, // 탭바 배경색
-          borderTopWidth: 0, // 탭바 상단 선 제거 (깔끔하게 보이기 위함)
+          borderTopWidth: 1, // 탭바 상단 선 제거 (깔끔하게 보이기 위함)
+          borderTopColor: themeMode === 'dark' ? '#333333' : '#E0E0E0',
+          paddingTop: 10,
+          paddingBottom: 20
         }
       }}>
       <Tabs.Screen
