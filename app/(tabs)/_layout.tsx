@@ -17,13 +17,13 @@ export default function TabLayout() {
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: activeColor, // 활성 탭 아이콘/텍스트 색상
-        tabBarInactiveTintColor: inactiveColor, // 비활성 탭 아이콘/텍스트 색상
+        tabBarActiveTintColor: activeColor, 
+        tabBarInactiveTintColor: inactiveColor, 
         headerShown: false,
         tabBarButton: HapticTab,
         tabBarStyle: {
-          backgroundColor: tabBarBgColor, // 탭바 배경색
-          borderTopWidth: 1, // 탭바 상단 선 제거 (깔끔하게 보이기 위함)
+          backgroundColor: tabBarBgColor, 
+          borderTopWidth: 1, 
           borderTopColor: themeMode === 'dark' ? '#333333' : '#E0E0E0',
           paddingTop: 10,
           paddingBottom: 20
